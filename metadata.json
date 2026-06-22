@@ -1,0 +1,6 @@
+{
+  "name": "萌趣连连看",
+  "description": "一款经典的卡通风连连看游戏，包含蜡笔小新、樱桃小丸子、吉伊卡哇等50个以上精彩关卡、多种难度、限时挑战模式以及精致动画和音效反馈！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
